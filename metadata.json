@@ -1,0 +1,6 @@
+{
+  "name": "Rivian R1T Cutaway & CARLA Simulator",
+  "description": "실시간 3D 분해·단면 관찰 및 CARLA 스타일 자율주행·물리 시뮬레이션으로 Rivian R1T 쿼드모터 전기차의 핵심 부품을 학습하는 엔지니어링 시뮬레이터",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
